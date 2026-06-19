@@ -1,0 +1,139 @@
+/* Destination Detail */
+.destination-detail {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.detail-hero {
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.detail-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.detail-content {
+  padding: 2rem;
+}
+
+.detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.detail-header h1 {
+  font-size: 2rem;
+  color: #2c3e50;
+  margin: 0;
+}
+
+.category {
+  background-color: #667eea;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+.detail-location {
+  color: #7f8c8d;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.detail-rating {
+  color: #f39c12;
+  font-size: 1rem;
+  margin-bottom: 2rem;
+}
+
+.detail-description {
+  margin-bottom: 2rem;
+}
+
+.detail-description h2,
+.detail-amenities h2 {
+  color: #2c3e50;
+  margin-bottom: 1rem;
+}
+
+.detail-description p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.detail-amenities {
+  margin-bottom: 2rem;
+}
+
+.detail-amenities ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.detail-amenities li {
+  color: #555;
+}
+
+.detail-booking-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+.booking-details p {
+  margin: 0.5rem 0;
+  color: #2c3e50;
+}
+
+.booking-details strong {
+  color: #34495e;
+}
+
+.book-btn {
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  white-space: nowrap;
+}
+
+.book-btn:hover {
+  background-color: #229954;
+}
+
+@media (max-width: 768px) {
+  .detail-booking-info {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .book-btn {
+    width: 100%;
+  }
+
+  .detail-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
